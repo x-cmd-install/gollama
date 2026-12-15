@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/sammcj/gollama/releases/419176134",
-  "assets_url": "https://api.github.com/repos/sammcj/gollama/releases/419176134/assets",
-  "upload_url": "https://uploads.github.com/repos/sammcj/gollama/releases/419176134/assets{?name,label}",
-  "html_url": "https://github.com/sammcj/gollama/releases/tag/v2.0.7",
-  "id": 419176134,
+  "url": "https://api.github.com/repos/sammcj/gollama/releases/482261488",
+  "assets_url": "https://api.github.com/repos/sammcj/gollama/releases/482261488/assets",
+  "upload_url": "https://uploads.github.com/repos/sammcj/gollama/releases/482261488/assets{?name,label}",
+  "html_url": "https://github.com/sammcj/gollama/releases/tag/v2.0.8",
+  "id": 482261488,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOMCr8Ws4Y_B7G",
-  "tag_name": "v2.0.7",
+  "node_id": "RE_kwDOMCr8Ws4cvrnw",
+  "tag_name": "v2.0.8",
   "target_commitish": "main",
-  "name": "Release v2.0.7",
+  "name": "Release v2.0.8",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-10-21T04:59:25Z",
-  "updated_at": "2026-10-21T05:01:17Z",
-  "published_at": "2026-10-21T05:01:14Z",
+  "created_at": "2026-12-14T20:33:38Z",
+  "updated_at": "2026-12-14T20:45:24Z",
+  "published_at": "2026-12-14T20:35:22Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/sammcj/gollama/releases/assets/661406246",
-      "id": 661406246,
-      "node_id": "RA_kwDOMCr8Ws4nbEIm",
+      "url": "https://api.github.com/repos/sammcj/gollama/releases/assets/881622245",
+      "id": 881622245,
+      "node_id": "RA_kwDOMCr8Ws40jHzl",
       "name": "gollama-linux-amd64.zip",
       "label": "",
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "raw",
       "state": "uploaded",
-      "size": 5011335,
-      "digest": "sha256:b6c77db09e14d2581ebd3d590df29da7d38170e8c37f5ed67e1a995d54adbe7d",
-      "download_count": 215,
-      "created_at": "2026-10-21T05:01:16Z",
-      "updated_at": "2026-10-21T05:01:17Z",
-      "browser_download_url": "https://github.com/sammcj/gollama/releases/download/v2.0.7/gollama-linux-amd64.zip"
+      "size": 5014240,
+      "digest": "sha256:0d0d1839cfba8c38cb5b34de59d059d17d25081e0c1e810468a6fa0a56bae074",
+      "download_count": 14,
+      "created_at": "2026-12-14T20:35:25Z",
+      "updated_at": "2026-12-14T20:35:26Z",
+      "browser_download_url": "https://github.com/sammcj/gollama/releases/download/v2.0.8/gollama-linux-amd64.zip"
     },
     {
-      "url": "https://api.github.com/repos/sammcj/gollama/releases/assets/661406212",
-      "id": 661406212,
-      "node_id": "RA_kwDOMCr8Ws4nbEIE",
+      "url": "https://api.github.com/repos/sammcj/gollama/releases/assets/881622177",
+      "id": 881622177,
+      "node_id": "RA_kwDOMCr8Ws40jHyh",
       "name": "gollama-linux-arm64.zip",
       "label": "",
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "raw",
       "state": "uploaded",
-      "size": 4463641,
-      "digest": "sha256:57708f266e5b94b7cf2cb1836cfb0e551c7581057a9e3abb76d8609fff656437",
-      "download_count": 27,
-      "created_at": "2026-10-21T05:01:15Z",
-      "updated_at": "2026-10-21T05:01:16Z",
-      "browser_download_url": "https://github.com/sammcj/gollama/releases/download/v2.0.7/gollama-linux-arm64.zip"
+      "size": 4464685,
+      "digest": "sha256:262c30d46c26598763958181c22811dee1b25a1252a79c219e825ad67e750b1b",
+      "download_count": 4,
+      "created_at": "2026-12-14T20:35:24Z",
+      "updated_at": "2026-12-14T20:35:25Z",
+      "browser_download_url": "https://github.com/sammcj/gollama/releases/download/v2.0.8/gollama-linux-arm64.zip"
     },
     {
-      "url": "https://api.github.com/repos/sammcj/gollama/releases/assets/661406194",
-      "id": 661406194,
-      "node_id": "RA_kwDOMCr8Ws4nbEHy",
+      "url": "https://api.github.com/repos/sammcj/gollama/releases/assets/881622087",
+      "id": 881622087,
+      "node_id": "RA_kwDOMCr8Ws40jHxH",
       "name": "gollama-macos.zip",
       "label": "",
       "uploader": {
@@ -137,15 +137,16 @@
       },
       "content_type": "raw",
       "state": "uploaded",
-      "size": 4630689,
-      "digest": "sha256:b9f628f2a2bf168cb3443206ac108740d2fcff037ab045ebc46603cbbe6452bd",
-      "download_count": 58,
-      "created_at": "2026-10-21T05:01:15Z",
-      "updated_at": "2026-10-21T05:01:15Z",
-      "browser_download_url": "https://github.com/sammcj/gollama/releases/download/v2.0.7/gollama-macos.zip"
+      "size": 4630641,
+      "digest": "sha256:9c313d6f3a8c8b21109d2bd4160b8f33516a64de4377182f13beb630bcf7c087",
+      "download_count": 1,
+      "created_at": "2026-12-14T20:35:23Z",
+      "updated_at": "2026-12-14T20:35:24Z",
+      "browser_download_url": "https://github.com/sammcj/gollama/releases/download/v2.0.8/gollama-macos.zip"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/sammcj/gollama/tarball/v2.0.7",
-  "zipball_url": "https://api.github.com/repos/sammcj/gollama/zipball/v2.0.7",
-  "body": "### [2.0.7](https://github.com/sammcj/gollama/compare/vv2.0.6...v2.0.7) (2026-10-21)\n\n\n### Documentation\n\n* **contributor:** contributors readme action update ([#238](https://github.com/sammcj/gollama/issues/238)) ([2165f13](https://github.com/sammcj/gollama/commit/2165f137df9274d7a813360bd294de6065240ec0))\n* **contributor:** contributors readme action update ([#242](https://github.com/sammcj/gollama/issues/242)) ([168cddf](https://github.com/sammcj/gollama/commit/168cddf360ef38ad9e7a51c3c9a2c3254cea61db))\n\n## What's Changed\n* docs(contributor): contributors readme action update by @github-actions[bot] in https://github.com/sammcj/gollama/pull/238\n* docs(contributor): contributors readme action update by @github-actions[bot] in https://github.com/sammcj/gollama/pull/242\n\n\n**Full Changelog**: https://github.com/sammcj/gollama/compare/v2.0.6...v2.0.7"
+  "tarball_url": "https://api.github.com/repos/sammcj/gollama/tarball/v2.0.8",
+  "zipball_url": "https://api.github.com/repos/sammcj/gollama/zipball/v2.0.8",
+  "body": "### [2.0.8](https://github.com/sammcj/gollama/compare/vv2.0.7...v2.0.8) (2026-12-14)\r\n\r\n\r\n### Bug Fixes\r\n\r\n* SECURITY: run the modelfile editor without a shell (GHSA-m9f6-hvc8-94cw) ([#243](https://github.com/sammcj/gollama/issues/243)) ([73f6824](https://github.com/sammcj/gollama/commit/73f68248ae6f78c576d62dc172a2633e328d2eab))\r\n\r\n## What's Changed\r\n* fix: run the modelfile editor without a shell (GHSA-m9f6-hvc8-94cw) by @sammcj in https://github.com/sammcj/gollama/pull/243\r\n\r\n\r\n**Full Changelog**: https://github.com/sammcj/gollama/compare/v2.0.7...v2.0.8",
+  "mentions_count": 1
 }
