@@ -2,6 +2,8 @@
 
 [中文版本](./README.cn.md)
 
+> ⚠️ This project is archived.
+
 Go manage your Ollama models
 
 [![x-cmd/install — gollama Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/gollama.svg)](https://x-cmd.com/install/gollama)
@@ -14,11 +16,11 @@ x install gollama
 
 ## Code insight
 
-Total: **5,755** lines of code across **27** files in the top 5 languages.
+Total: **6,040** lines of code across **29** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 5,649 | 503 | 873 | 24 |
+| Go | 5,934 | 503 | 890 | 26 |
 | Makefile | 75 | 8 | 23 | 1 |
 | Sh | 31 | 8 | 12 | 1 |
 | Markdown | 0 | 338 | 108 | 1 |
@@ -31,36 +33,36 @@ Total: **5,755** lines of code across **27** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.0.7` (2026-10-21)
-- **Last commit**: 2026-10-21
+- **Latest**: `v2.0.8` (2026-12-14)
+- **Last commit**: 2026-12-14
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 1,855 · **Forks**: 116 · **Open issues**: 87 · **Contributors**: 18
+- **Stars**: 1,855 · **Forks**: 119 · **Open issues**: 87 · **Contributors**: 18
 
 ## Totals (cumulative)
 
-- **Releases**: 109 · **Merged PRs**: 127 · **Open PRs**: 1 · **Closed issues**: 87 · **Open issues**: 0 · **Commits**: 224
+- **Releases**: 110 · **Merged PRs**: 128 · **Open PRs**: 0 · **Closed issues**: 87 · **Open issues**: 0 · **Commits**: 225
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 1 | 0 | 1 | 0 | 0 | 1 |
-| 90d | 2026-09-15 | 2 | 2 | 1 | 0 | 0 | 4 |
-| last180d | 2026-06-17 | 2 | 4 | 1 | 0 | 0 | 5 |
-| 360d | 2025-12-19 | 6 | 11 | 1 | 3 | 0 | 13 |
-| last720d | 2024-12-24 | 49 | 52 | 1 | 39 | 0 | 75 |
+| 30d | 2026-11-15 | 1 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-16 | 2 | 1 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-16 | 3 | 3 | 0 | 0 | 0 | 5 |
+| last180d | 2026-06-18 | 3 | 5 | 0 | 0 | 0 | 6 |
+| 360d | 2025-12-20 | 7 | 12 | 0 | 3 | 0 | 14 |
+| last720d | 2024-12-25 | 50 | 53 | 0 | 39 | 0 | 76 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [gollama-linux-amd64.zip](https://github.com/sammcj/gollama/releases/download/v2.0.7/gollama-linux-amd64.zip) | 4.8 MiB | `native/linux/x64` |
-| [gollama-linux-arm64.zip](https://github.com/sammcj/gollama/releases/download/v2.0.7/gollama-linux-arm64.zip) | 4.3 MiB | `native/linux/arm64` |
-| [gollama-macos.zip](https://github.com/sammcj/gollama/releases/download/v2.0.7/gollama-macos.zip) | 4.4 MiB | `native/darwin/x64` |
+| [gollama-linux-amd64.zip](https://github.com/sammcj/gollama/releases/download/v2.0.8/gollama-linux-amd64.zip) | 4.8 MiB | `native/linux/x64` |
+| [gollama-linux-arm64.zip](https://github.com/sammcj/gollama/releases/download/v2.0.8/gollama-linux-arm64.zip) | 4.3 MiB | `native/linux/arm64` |
+| [gollama-macos.zip](https://github.com/sammcj/gollama/releases/download/v2.0.8/gollama-macos.zip) | 4.4 MiB | `native/darwin/x64` |
 
 ## Improve this data
 
@@ -71,4 +73,4 @@ Install metadata for gollama lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:15:14Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:17:59Z._
