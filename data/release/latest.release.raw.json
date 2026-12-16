@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5014240,
       "digest": "sha256:0d0d1839cfba8c38cb5b34de59d059d17d25081e0c1e810468a6fa0a56bae074",
-      "download_count": 14,
+      "download_count": 23,
       "created_at": "2026-12-14T20:35:25Z",
       "updated_at": "2026-12-14T20:35:26Z",
       "browser_download_url": "https://github.com/sammcj/gollama/releases/download/v2.0.8/gollama-linux-amd64.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4464685,
       "digest": "sha256:262c30d46c26598763958181c22811dee1b25a1252a79c219e825ad67e750b1b",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-14T20:35:24Z",
       "updated_at": "2026-12-14T20:35:25Z",
       "browser_download_url": "https://github.com/sammcj/gollama/releases/download/v2.0.8/gollama-linux-arm64.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4630641,
       "digest": "sha256:9c313d6f3a8c8b21109d2bd4160b8f33516a64de4377182f13beb630bcf7c087",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-14T20:35:23Z",
       "updated_at": "2026-12-14T20:35:24Z",
       "browser_download_url": "https://github.com/sammcj/gollama/releases/download/v2.0.8/gollama-macos.zip"
