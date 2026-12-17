@@ -49,12 +49,12 @@ Total: **6,040** lines of code across **29** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-17 | 2 | 1 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-17 | 3 | 3 | 0 | 0 | 0 | 5 |
-| last180d | 2026-06-19 | 3 | 5 | 0 | 0 | 0 | 6 |
-| 360d | 2025-12-21 | 7 | 12 | 0 | 3 | 0 | 14 |
-| last720d | 2024-12-26 | 50 | 53 | 0 | 39 | 0 | 76 |
+| 30d | 2026-11-17 | 1 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-18 | 2 | 1 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-18 | 3 | 3 | 0 | 0 | 0 | 5 |
+| last180d | 2026-06-20 | 3 | 5 | 0 | 0 | 0 | 6 |
+| 360d | 2025-12-22 | 7 | 12 | 0 | 3 | 0 | 14 |
+| last720d | 2024-12-27 | 50 | 53 | 0 | 39 | 0 | 76 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for gollama lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:16:22Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:02:39Z._
