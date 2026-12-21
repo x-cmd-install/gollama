@@ -39,7 +39,7 @@ Total: **6,040** lines of code across **29** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,854 · **Forks**: 118 · **Open issues**: 87 · **Contributors**: 18
+- **Stars**: 1,853 · **Forks**: 118 · **Open issues**: 87 · **Contributors**: 18
 
 ## Totals (cumulative)
 
@@ -49,12 +49,12 @@ Total: **6,040** lines of code across **29** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-21 | 2 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-21 | 3 | 3 | 0 | 0 | 0 | 5 |
-| last180d | 2026-06-23 | 3 | 5 | 0 | 0 | 0 | 6 |
-| 360d | 2025-12-25 | 7 | 12 | 0 | 3 | 0 | 7 |
-| last720d | 2024-12-30 | 46 | 50 | 0 | 38 | 0 | 72 |
+| 30d | 2026-11-21 | 1 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-22 | 1 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-22 | 3 | 3 | 0 | 0 | 0 | 5 |
+| last180d | 2026-06-24 | 3 | 5 | 0 | 0 | 0 | 6 |
+| 360d | 2025-12-26 | 7 | 12 | 0 | 3 | 0 | 7 |
+| last720d | 2024-12-31 | 46 | 50 | 0 | 38 | 0 | 72 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for gollama lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:49:48Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:35:53Z._
