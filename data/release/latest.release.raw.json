@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5014240,
       "digest": "sha256:0d0d1839cfba8c38cb5b34de59d059d17d25081e0c1e810468a6fa0a56bae074",
-      "download_count": 45,
+      "download_count": 48,
       "created_at": "2026-12-14T20:35:25Z",
       "updated_at": "2026-12-14T20:35:26Z",
       "browser_download_url": "https://github.com/sammcj/gollama/releases/download/v2.0.8/gollama-linux-amd64.zip"
