@@ -1,17 +1,10 @@
-- repo: homebrew
-  srcname: gollama
-  visiblename: gollama
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Go manage your Ollama models
 - repo: aur
   srcname: gollama
   binname: gollama
   visiblename: gollama
   version: 2.0.7
   origversion: 2.0.7-1
-  status: newest
+  status: outdated
   summary: Go manage your Ollama models
   maintainers:
     - ryan.steed@aur
@@ -21,8 +14,8 @@
   srcname: gollama-bin
   binname: gollama-bin
   visiblename: gollama-bin
-  version: 2.0.7
-  origversion: 2.0.7-1
+  version: 2.0.8
+  origversion: 2.0.8-1
   status: newest
   summary: Go manage your Ollama models
   maintainers:
@@ -45,8 +38,8 @@
   srcname: misc/gollama
   binname: gollama
   visiblename: misc/gollama
-  version: 2.0.7
-  origversion: 2.0.7_2
+  version: 2.0.8
+  origversion: null
   status: newest
   summary: Go manage your Ollama models
   maintainers:
@@ -56,9 +49,16 @@
 - repo: homebrew
   srcname: gollama
   visiblename: gollama
-  version: 2.0.7
+  version: 2.0.8
   origversion: null
   status: newest
+  summary: Go manage your Ollama models
+- repo: homebrew
+  srcname: gollama
+  visiblename: gollama
+  version: HEAD
+  origversion: null
+  status: rolling
   summary: Go manage your Ollama models
 - repo: nix_stable_24_11
   srcname: gollama
@@ -98,7 +98,7 @@
   visiblename: gollama
   version: 2.0.7
   origversion: null
-  status: newest
+  status: outdated
   summary: Go manage your Ollama models
   maintainers:
     - genga898@gmail.com
@@ -109,9 +109,45 @@
   visiblename: gollama
   version: 2.0.7
   origversion: null
-  status: newest
+  status: outdated
   summary: Go manage your Ollama models
   maintainers:
     - genga898@gmail.com
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: gollama
+  binname: gollama
+  visiblename: gollama
+  version: 2.0.7
+  origversion: 2.0.7-1
+  status: outdated
+  summary: Go manage your Ollama models
+  maintainers:
+    - ryan.steed@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: gollama-bin
+  binname: gollama-bin
+  visiblename: gollama-bin
+  version: 2.0.8
+  origversion: 2.0.8-1
+  status: newest
+  summary: Go manage your Ollama models
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: gollama-git
+  binname: gollama-git
+  visiblename: gollama-git
+  version: 1.37.3.r0.g1358225
+  origversion: 1.37.3.r0.g1358225-1
+  status: rolling
+  summary: Go manage your Ollama models
+  maintainers:
+    - ryan.steed@aur
   licenses:
     - MIT
