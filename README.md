@@ -49,12 +49,12 @@ Total: **6,040** lines of code across **29** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-26 | 1 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-26 | 3 | 3 | 0 | 0 | 0 | 5 |
-| last180d | 2026-06-28 | 3 | 5 | 0 | 0 | 0 | 6 |
-| 360d | 2025-12-30 | 7 | 5 | 0 | 2 | 0 | 7 |
-| last720d | 2025-01-04 | 46 | 50 | 0 | 38 | 0 | 72 |
+| 30d | 2026-11-26 | 1 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-27 | 1 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-27 | 3 | 2 | 0 | 0 | 0 | 5 |
+| last180d | 2026-06-29 | 3 | 5 | 0 | 0 | 0 | 6 |
+| 360d | 2025-12-31 | 4 | 5 | 0 | 2 | 0 | 7 |
+| last720d | 2025-01-05 | 46 | 50 | 0 | 38 | 0 | 72 |
 
 ## Release assets
 
@@ -63,6 +63,15 @@ Total: **6,040** lines of code across **29** files in the top 5 languages.
 | [gollama-linux-amd64.zip](https://github.com/sammcj/gollama/releases/download/v2.0.8/gollama-linux-amd64.zip) | 4.8 MiB | `native/linux/x64` |
 | [gollama-linux-arm64.zip](https://github.com/sammcj/gollama/releases/download/v2.0.8/gollama-linux-arm64.zip) | 4.3 MiB | `native/linux/arm64` |
 | [gollama-macos.zip](https://github.com/sammcj/gollama/releases/download/v2.0.8/gollama-macos.zip) | 4.4 MiB | `native/darwin/x64` |
+
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/gollama). **4** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.0.8` | ✅ latest |
+| Nix unstable | `2.0.7` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +82,4 @@ Install metadata for gollama lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:22:08Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:50:45Z._
